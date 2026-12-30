@@ -762,7 +762,7 @@ export default function App() {
               </nav>
             </div>
             <div className="footer__bottom">
-              <p>© 2026 OAKEN. Botanical Sparkling. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} OAKEN. Botanical Sparkling. All rights reserved.</p>
               <p>
                 Please enjoy OAKEN responsibly. For adults of legal drinking age only.
                 OAKEN is currently in development and not yet available for purchase.
